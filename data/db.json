@@ -671,7 +671,7 @@
       "previewData": null,
       "previewImage": "https://raw.githubusercontent.com/Shebyyy/AnymeX-themes-db/main/uploads/previews/preview_1793025145976_m7pzsbtkpbm.jpg",
       "likesCount": 0,
-      "viewsCount": 8,
+      "viewsCount": 9,
       "status": "PENDING",
       "createdBy": "cmvpcnceum5einxib42d",
       "createdAt": "2026-10-26T14:32:28.474Z",
@@ -1296,11 +1296,6 @@
     {
       "id": "cmxzfwarauio3jysuc8e",
       "themeId": "cmpcbgxc4gjifxcmysmm",
-      "userToken": "anymex_1797988238115_436mr2k7q"
-    },
-    {
-      "id": "cmxzfxhd25ssikmp388u",
-      "themeId": "cmvpcvn0agyjnewh77t4",
       "userToken": "anymex_1797988238115_436mr2k7q"
     }
   ],
