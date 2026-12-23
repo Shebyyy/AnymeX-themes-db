@@ -456,7 +456,7 @@
       "previewImage": null,
       "discordPostId": "1549736002036170843",
       "likesCount": 2,
-      "viewsCount": 180,
+      "viewsCount": 181,
       "status": "APPROVED",
       "createdBy": "cmmgm3qgn0000jv040asl80oo",
       "createdAt": "2026-03-08T10:10:38",
@@ -1306,11 +1306,6 @@
     {
       "id": "cmxzfzg4qzgp81g2kx6",
       "themeId": "cmoegw0egkgtq1zu7z19",
-      "userToken": "anymex_1797988238115_436mr2k7q"
-    },
-    {
-      "id": "cmxzg04pldt21nmnqdvw",
-      "themeId": "cmmgdlizn0001kz0423pl624l",
       "userToken": "anymex_1797988238115_436mr2k7q"
     }
   ],
