@@ -527,7 +527,7 @@
       "previewData": null,
       "previewImage": "https://raw.githubusercontent.com/Shebyyy/AnymeX-themes-db/main/uploads/previews/preview_1777129277555_rz4hpoh0208.png",
       "likesCount": 2,
-      "viewsCount": 153,
+      "viewsCount": 154,
       "status": "APPROVED",
       "createdBy": "cmodzkwu4h8nbl7mqrj6",
       "createdAt": "2026-04-25T15:01:20.008Z",
@@ -1317,11 +1317,6 @@
       "id": "cmy5zbl4w9wr93sm1qeg",
       "themeId": "cmoegw0egkgtq1zu7z19",
       "userToken": "anymex_1797947429920_74az1jt7a"
-    },
-    {
-      "id": "cmy6f5ur0u7cg6u9i25",
-      "themeId": "cmoegw0egkgtq1zu7z19",
-      "userToken": "anymex_1798410367374_4q9favfy9"
     }
   ],
   "AppSettings": []
